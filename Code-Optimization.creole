@@ -1,0 +1,9 @@
+After we write the initial page
+
+```ruby
+def test(a)
+  b=[]
+  a.each {|x| b.push(x) unless b.include?(x) }
+  puts b
+end
+```
